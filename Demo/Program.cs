@@ -10,6 +10,7 @@ namespace Demo
 
 
 
+
             /// using CompanyADbContext dbContext = new CompanyADbContext();
             /// 
             /// var Emp01 = dbContext.Employees.FirstOrDefault(predicate: E => E.EmpId == 80);
